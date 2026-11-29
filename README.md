@@ -83,7 +83,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 </details>
 
 <details>
-<summary><picture><img src="assets/arc-apps.svg" height="40" align="middle" alt="アプリ / APPS (9)"></picture></summary>
+<summary><picture><img src="assets/arc-apps.svg" height="40" align="middle" alt="アプリ / APPS (10)"></picture></summary>
 <br>
 
 | Repo | 内容 | Lang | Release |
@@ -96,6 +96,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 | [koe-loom](https://github.com/takosasi-dev/koe-loom) | Discord などで使える Windows 11 向けボイスチェンジャー（DSP のみ、JUCE / C++）。プレリリース | C++ | v0.6.0 |
 | [padsight](https://github.com/takosasi-dev/padsight) | ゲームパッドの入力(ボタン・スティック・入力の履歴)を、ゲームの上に重ねて表示する Windows の常駐アプリ | C# | - |
 | [procsight](https://github.com/takosasi-dev/procsight) | タスクマネージャーの代わりになる、日本語の Windows 11 用プロセス管理(Rust + egui)。プロセスには触らずに調べる | Rust | v0.4.0 |
+| [rigsight](https://github.com/takosasi-dev/rigsight) | Windows の PC の CPU・GPU・マザーボード・メモリ・ストレージの状態を、日本語の画面とグラフで見る常駐ソフト(センサーは読むだけ。ハードウェアには書き込まない) | C# | v0.4.0 |
 | [taskdeck](https://github.com/takosasi-dev/taskdeck) | Windows 常駐の Todo アプリ。どこからでも Ctrl+Shift+Space で1行入力 | C# | v0.1.1 |
 
 </details>
@@ -429,7 +430,7 @@ LED の板を、列車の案内が一瞬で通過します。4 けたの列車�
 <img src="assets/fortune.svg" width="100%" alt="本日の運行占い。毎朝引き直します">
 
 <!-- FORTUNE:START -->
-本日のおすすめ: <a href="https://github.com/takosasi-dev/broken-name-watch">broken-name-watch</a>（見えない文字や Windows で使えない文字を含む名前を警告する）
+本日のおすすめ: <a href="https://github.com/takosasi-dev/win-loss-tracker">win-loss-tracker</a>（遊技の収支をオフラインで記録・集計する Android アプリ(INTERNET 権限なし)）
 <!-- FORTUNE:END -->
 
 </details>
@@ -489,9 +490,9 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 <img src="assets/subnet.svg" width="100%" alt="本日のサブネット問題">
 
 <!-- SUBNET:START -->
-<details><summary>14 台</summary><blockquote><b>正解。</b>/28 は、最後の数字を 16 ずつに区切ります。251 は 240〜255 の区切りに入るので、ネットワークアドレスは 172.26.76.240、ブロードキャストアドレスは 172.26.76.255。アドレスは全部で 16 個、使えるホストはそこから 2 を引いて 14 台です。</blockquote></details>
-<details><summary>16 台</summary><blockquote><b>不正解。</b>それはアドレスの総数です。ネットワークアドレスとブロードキャストアドレスの 2 つは使えません。</blockquote></details>
-<details><summary>15 台</summary><blockquote><b>不正解。</b>引くのは 2 つです(ネットワークアドレスとブロードキャストアドレス)。</blockquote></details>
+<details><summary>192.168.180.255</summary><blockquote><b>不正解。</b>それは /24 のときの答えです。/27 はもっと細かく区切ります。</blockquote></details>
+<details><summary>192.168.180.159</summary><blockquote><b>正解。</b>/27 は、最後の数字を 32 ずつに区切ります。137 は 128〜159 の区切りに入るので、ネットワークアドレスは 192.168.180.128、ブロードキャストアドレスは 192.168.180.159。アドレスは全部で 32 個、使えるホストはそこから 2 を引いて 30 台です。</blockquote></details>
+<details><summary>192.168.180.158</summary><blockquote><b>不正解。</b>それは最後に使えるホストのアドレスです。ブロードキャストアドレスはその 1 つ後ろです。</blockquote></details>
 <!-- SUBNET:END -->
 
 </details>
@@ -507,10 +508,10 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 たどり終わったら、選んだのりばを押して答え合わせをどうぞ。
 
 <!-- AMIDA:START -->
-<details><summary>1 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/padsight">padsight</a>(ゲームパッドの入力(ボタン・スティック・入力の履歴)を、ゲームの上に重ねて表示する Windows の常駐アプリ)。</blockquote></details>
-<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/dbc-agent">dbc-agent</a>(Linux サーバの systemd unit 単位の負荷と待たされ率(PSI)を集める常駐エージェント。DBC のサーバ側)。</blockquote></details>
-<details><summary>3 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/dbc-gui">dbc-gui</a>(DBC の PC 側。SSH トンネル越しに Linux サーバの systemd unit 単位の負荷を見る)。</blockquote></details>
-<details><summary>4 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/glintloop">glintloop</a>(画像にエフェクトを重ねて短いループ アニメーション(GIF・APNG・WebP)を作る Windows アプリ)。</blockquote></details>
+<details><summary>1 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/reply-riff">reply-riff</a>(1 小節を聞いて、A S D F J K L ; の 8 キーで弾き返す。合うと伴奏が育つ、ブラウザで遊べる耳コピのゲーム(Godot 4.7 / Web))。</blockquote></details>
+<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/minecraft-backrooms-level0">minecraft-backrooms-level0</a>(Minecraft統合版アドオン。The Backrooms の Level 0 を専用ディメンションに無限生成(非公式))。</blockquote></details>
+<details><summary>3 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/page-brief">page-brief</a>(Chrome の端末内 AI でページを要約し、出典行つきの Markdown でコピーする拡張)。</blockquote></details>
+<details><summary>4 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/dbc-gui">dbc-gui</a>(DBC の PC 側。SSH トンネル越しに Linux サーバの systemd unit 単位の負荷を見る)。</blockquote></details>
 <!-- AMIDA:END -->
 
 </details>
