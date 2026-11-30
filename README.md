@@ -430,7 +430,7 @@ LED の板を、列車の案内が一瞬で通過します。4 けたの列車�
 <img src="assets/fortune.svg" width="100%" alt="本日の運行占い。毎朝引き直します">
 
 <!-- FORTUNE:START -->
-本日のおすすめ: <a href="https://github.com/takosasi-dev/win-loss-tracker">win-loss-tracker</a>（遊技の収支をオフラインで記録・集計する Android アプリ(INTERNET 権限なし)）
+本日のおすすめ: <a href="https://github.com/takosasi-dev/glintloop">glintloop</a>（画像にエフェクトを重ねて短いループ アニメーション(GIF・APNG・WebP)を作る Windows アプリ）
 <!-- FORTUNE:END -->
 
 </details>
@@ -490,9 +490,9 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 <img src="assets/subnet.svg" width="100%" alt="本日のサブネット問題">
 
 <!-- SUBNET:START -->
-<details><summary>192.168.180.255</summary><blockquote><b>不正解。</b>それは /24 のときの答えです。/27 はもっと細かく区切ります。</blockquote></details>
-<details><summary>192.168.180.159</summary><blockquote><b>正解。</b>/27 は、最後の数字を 32 ずつに区切ります。137 は 128〜159 の区切りに入るので、ネットワークアドレスは 192.168.180.128、ブロードキャストアドレスは 192.168.180.159。アドレスは全部で 32 個、使えるホストはそこから 2 を引いて 30 台です。</blockquote></details>
-<details><summary>192.168.180.158</summary><blockquote><b>不正解。</b>それは最後に使えるホストのアドレスです。ブロードキャストアドレスはその 1 つ後ろです。</blockquote></details>
+<details><summary>192.168.48.192</summary><blockquote><b>不正解。</b>それは 1 つ後ろの区切りのネットワークアドレスです。</blockquote></details>
+<details><summary>192.168.48.191</summary><blockquote><b>正解。</b>/29 は、最後の数字を 8 ずつに区切ります。190 は 184〜191 の区切りに入るので、ネットワークアドレスは 192.168.48.184、ブロードキャストアドレスは 192.168.48.191。アドレスは全部で 8 個、使えるホストはそこから 2 を引いて 6 台です。</blockquote></details>
+<details><summary>192.168.48.190</summary><blockquote><b>不正解。</b>それは最後に使えるホストのアドレスです。ブロードキャストアドレスはその 1 つ後ろです。</blockquote></details>
 <!-- SUBNET:END -->
 
 </details>
@@ -508,10 +508,10 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 たどり終わったら、選んだのりばを押して答え合わせをどうぞ。
 
 <!-- AMIDA:START -->
-<details><summary>1 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/reply-riff">reply-riff</a>(1 小節を聞いて、A S D F J K L ; の 8 キーで弾き返す。合うと伴奏が育つ、ブラウザで遊べる耳コピのゲーム(Godot 4.7 / Web))。</blockquote></details>
-<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/minecraft-backrooms-level0">minecraft-backrooms-level0</a>(Minecraft統合版アドオン。The Backrooms の Level 0 を専用ディメンションに無限生成(非公式))。</blockquote></details>
-<details><summary>3 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/page-brief">page-brief</a>(Chrome の端末内 AI でページを要約し、出典行つきの Markdown でコピーする拡張)。</blockquote></details>
-<details><summary>4 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/dbc-gui">dbc-gui</a>(DBC の PC 側。SSH トンネル越しに Linux サーバの systemd unit 単位の負荷を見る)。</blockquote></details>
+<details><summary>1 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/parry-duel">parry-duel</a>(当たる瞬間に、弾く。敵の攻撃を弾いて反撃する、ブラウザで遊べる 1 対 1 のゲーム(Godot 4.7 / Web))。</blockquote></details>
+<details><summary>2 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/minecraft-item-pipe">minecraft-item-pipe</a>(Minecraft統合版のアイテム輸送パイプ。コンテナ間を自動搬送・仕分け)。</blockquote></details>
+<details><summary>3 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/gameboy-pocket-pane">gameboy-pocket-pane</a>(ゲームボーイ（PocketPane）: Claude Code のペインでゲームボーイ互換の ROM を遊ぶ mod。/gb で開き、サンプルゲーム同梱)。</blockquote></details>
+<details><summary>4 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/key-blink">key-blink</a>(押したキーの場所へ、一瞬で跳ぶ。キーボードの 30 キーが自機の場所になる縦のシューティング、ブラウザで遊べるゲーム(Godot 4.7 / Web))。</blockquote></details>
 <!-- AMIDA:END -->
 
 </details>
