@@ -58,7 +58,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 <!-- ARCHIVE:START -->
 
 <details>
-<summary><picture><img src="assets/arc-games.svg" height="40" align="middle" alt="ゲーム / GAMES (16)"></picture></summary>
+<summary><picture><img src="assets/arc-games.svg" height="40" align="middle" alt="ゲーム / GAMES (17)"></picture></summary>
 <br>
 
 | Repo | 内容 | Lang | Release |
@@ -70,9 +70,10 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 | [key-swat](https://github.com/takosasi-dev/key-swat) | 広がる前に、そのキーを押して潰す。画面のキーボードに湧く虫を手元のキーで潰す、ブラウザで遊べるゲーム(Godot 4.7 / Web) | GDScript | - |
 | [key-turf](https://github.com/takosasi-dev/key-turf) | 外に線を引いて戻ると、囲んだ所が自分の色になる。1 つのキーボードを 2 人で分ける(1 人なら CPU と)、ブラウザで遊べる陣取り(Godot 4.7 / Web) | GDScript | - |
 | [luck-ladder](https://github.com/takosasi-dev/luck-ladder) | ブラウザで遊べるトランプのハイ&ロー(Godot 4.7.2 / Web) | GDScript | v0.8.0 |
+| [mel-gacha-mock](https://github.com/takosasi-dev/mel-gacha-mock) | メルガチャの「ガチャを引く」の動きだけを Godot で写したモック(ダミーのメール) | GDScript | - |
 | [packet-bouncer](https://github.com/takosasi-dev/packet-bouncer) | ブラウザで遊ぶパケット検問ゲーム(Godot 4.7・開発中) | GDScript | - |
 | [parry-duel](https://github.com/takosasi-dev/parry-duel) | 当たる瞬間に、弾く。敵の攻撃を弾いて反撃する、ブラウザで遊べる 1 対 1 のゲーム(Godot 4.7 / Web) | GDScript | v0.3.0 |
-| [rail-rampage](https://github.com/takosasi-dev/rail-rampage) | トロッコ問題を題材にした横スクロールの1ボタン破壊ゲーム（Godot 4） | GDScript | v0.1.2 |
+| [rail-rampage](https://github.com/takosasi-dev/rail-rampage) | トロッコ問題を題材にした横スクロールの1ボタン破壊ゲーム（Godot 4） | GDScript | v0.2.0 |
 | [reply-riff](https://github.com/takosasi-dev/reply-riff) | 1 小節を聞いて、A S D F J K L ; の 8 キーで弾き返す。合うと伴奏が育つ、ブラウザで遊べる耳コピのゲーム(Godot 4.7 / Web) | GDScript | - |
 | [root-call](https://github.com/takosasi-dev/root-call) | 夜間当番になって、端末にコマンドを打って夜の障害を原因から直す、ブラウザで遊べるゲーム(Godot 4.7 / Web) | GDScript | - |
 | [shapez-quad-forge](https://github.com/takosasi-dev/shapez-quad-forge) | shapez.io の目標シェイプから建物数最小の構築手順を逆算するツール (QuadForge) | Python | v0.2.0 |
@@ -83,21 +84,23 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 </details>
 
 <details>
-<summary><picture><img src="assets/arc-apps.svg" height="40" align="middle" alt="アプリ / APPS (10)"></picture></summary>
+<summary><picture><img src="assets/arc-apps.svg" height="40" align="middle" alt="アプリ / APPS (12)"></picture></summary>
 <br>
 
 | Repo | 内容 | Lang | Release |
 |---|---|---|---|
-| [-ai-work-board-](https://github.com/takosasi-dev/-ai-work-board-) | 各 AI との作業の進み具合を1枚の画面で見て書けるボード | Python | v0.4.0 |
+| [-ai-work-board-](https://github.com/takosasi-dev/-ai-work-board-) | 各 AI との作業の進み具合を1枚の画面で見て書けるボード | Python | v0.4.1 |
 | [deskkit](https://github.com/takosasi-dev/deskkit) | Windows 用 QOL ツールキット(ModeShift / DropSort / LayoutKeep / ClipShelf)を1つの常駐アプリに | Python | v0.4.1 |
 | [glintloop](https://github.com/takosasi-dev/glintloop) | 画像にエフェクトを重ねて短いループ アニメーション(GIF・APNG・WebP)を作る Windows アプリ | - | v0.6.0 |
 | [hush-switch](https://github.com/takosasi-dev/hush-switch) | 指定したアプリの音だけをボタン1つでミュート/解除する Windows 用ソフト (C# / WPF / Core Audio) | C# | v0.3.0 |
 | [kanade-daw](https://github.com/takosasi-dev/kanade-daw) | AI 音楽生成・自動採譜を核にした統合 DAW(C++20 / JUCE 8、ローカル完結) | C++ | v0.6.0 |
 | [koe-loom](https://github.com/takosasi-dev/koe-loom) | Discord などで使える Windows 11 向けボイスチェンジャー（DSP のみ、JUCE / C++）。プレリリース | C++ | v0.6.0 |
 | [padsight](https://github.com/takosasi-dev/padsight) | ゲームパッドの入力(ボタン・スティック・入力の履歴)を、ゲームの上に重ねて表示する Windows の常駐アプリ | C# | - |
+| [port-patch](https://github.com/takosasi-dev/port-patch) | AlmaLinux 9 の更新と、待ち受けポート・firewalld の食い違いを 1 画面で見る TUI(開発中・実機未確認) | Python | - |
 | [procsight](https://github.com/takosasi-dev/procsight) | タスクマネージャーの代わりになる、日本語の Windows 11 用プロセス管理(Rust + egui)。プロセスには触らずに調べる | Rust | v0.4.0 |
 | [rigsight](https://github.com/takosasi-dev/rigsight) | Windows の PC の CPU・GPU・マザーボード・メモリ・ストレージの状態を、日本語の画面とグラフで見る常駐ソフト(センサーは読むだけ。ハードウェアには書き込まない) | C# | v0.4.0 |
 | [taskdeck](https://github.com/takosasi-dev/taskdeck) | Windows 常駐の Todo アプリ。どこからでも Ctrl+Shift+Space で1行入力 | C# | v0.1.1 |
+| [wiresight](https://github.com/takosasi-dev/wiresight) | 通信しているプロセスと相手先を見るだけの Windows 用モニター(通信は止めない・変えない) | C# | v0.1.0 |
 
 </details>
 
@@ -236,7 +239,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 <picture><source media="(max-width: 600px)" srcset="assets/timetable-m.svg"><img src="assets/timetable.svg" width="100%" alt="時刻表: 過去 4 週間の公開コミットを、コミットした時刻で並べた駅の時刻表。行が「時」、数字が「分」。平日と土・休日の 2 列で、始発・終電・いちばん混む時間帯に印"></picture>
 <!-- The annual report is on show in December only. scripts/ext_annual.py fills this in. -->
 <!-- ANNUAL:START -->
-
+<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 3 日 現在)。新設した駅 83 駅、リリースを出した駅 63 駅、総運行本数 1,189 本、運行した日(336 日中) 81 日、最長の連続運行 24 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 9 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 34 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 173 本"></picture>
 <!-- ANNUAL:END -->
 
 </div>
@@ -430,7 +433,7 @@ LED の板を、列車の案内が一瞬で通過します。4 けたの列車�
 <img src="assets/fortune.svg" width="100%" alt="本日の運行占い。毎朝引き直します">
 
 <!-- FORTUNE:START -->
-本日のおすすめ: <a href="https://github.com/takosasi-dev/glintloop">glintloop</a>（画像にエフェクトを重ねて短いループ アニメーション(GIF・APNG・WebP)を作る Windows アプリ）
+本日のおすすめ: <a href="https://github.com/takosasi-dev/diag-sheet">diag-sheet</a>（診断ツールの結果 JSON を共通のシート形式に変換する）
 <!-- FORTUNE:END -->
 
 </details>
@@ -490,9 +493,9 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 <img src="assets/subnet.svg" width="100%" alt="本日のサブネット問題">
 
 <!-- SUBNET:START -->
-<details><summary>192.168.48.192</summary><blockquote><b>不正解。</b>それは 1 つ後ろの区切りのネットワークアドレスです。</blockquote></details>
-<details><summary>192.168.48.191</summary><blockquote><b>正解。</b>/29 は、最後の数字を 8 ずつに区切ります。190 は 184〜191 の区切りに入るので、ネットワークアドレスは 192.168.48.184、ブロードキャストアドレスは 192.168.48.191。アドレスは全部で 8 個、使えるホストはそこから 2 を引いて 6 台です。</blockquote></details>
-<details><summary>192.168.48.190</summary><blockquote><b>不正解。</b>それは最後に使えるホストのアドレスです。ブロードキャストアドレスはその 1 つ後ろです。</blockquote></details>
+<details><summary>10.163.220.0</summary><blockquote><b>不正解。</b>それは /24 のときの答えです。/27 はもっと細かく区切ります。</blockquote></details>
+<details><summary>10.163.220.65</summary><blockquote><b>不正解。</b>それは最初に使えるホストのアドレスです。ネットワークアドレスはその 1 つ前です。</blockquote></details>
+<details><summary>10.163.220.64</summary><blockquote><b>正解。</b>/27 は、最後の数字を 32 ずつに区切ります。81 は 64〜95 の区切りに入るので、ネットワークアドレスは 10.163.220.64、ブロードキャストアドレスは 10.163.220.95。アドレスは全部で 32 個、使えるホストはそこから 2 を引いて 30 台です。</blockquote></details>
 <!-- SUBNET:END -->
 
 </details>
@@ -508,10 +511,10 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 たどり終わったら、選んだのりばを押して答え合わせをどうぞ。
 
 <!-- AMIDA:START -->
-<details><summary>1 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/parry-duel">parry-duel</a>(当たる瞬間に、弾く。敵の攻撃を弾いて反撃する、ブラウザで遊べる 1 対 1 のゲーム(Godot 4.7 / Web))。</blockquote></details>
-<details><summary>2 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/minecraft-item-pipe">minecraft-item-pipe</a>(Minecraft統合版のアイテム輸送パイプ。コンテナ間を自動搬送・仕分け)。</blockquote></details>
-<details><summary>3 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/gameboy-pocket-pane">gameboy-pocket-pane</a>(ゲームボーイ（PocketPane）: Claude Code のペインでゲームボーイ互換の ROM を遊ぶ mod。/gb で開き、サンプルゲーム同梱)。</blockquote></details>
-<details><summary>4 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/key-blink">key-blink</a>(押したキーの場所へ、一瞬で跳ぶ。キーボードの 30 キーが自機の場所になる縦のシューティング、ブラウザで遊べるゲーム(Godot 4.7 / Web))。</blockquote></details>
+<details><summary>1 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/report-age">report-age</a>(調査ノートがいつ書かれたか、どれだけ古いか、調べ直しが要るかを表示する)。</blockquote></details>
+<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/timer-board">timer-board</a>(systemd タイマーの次回・前回・成否を一覧にする TUI/CLI(読むだけ))。</blockquote></details>
+<details><summary>3 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/diag-cron">diag-cron</a>(診断ツールを定期実行して結果を測定条件つきで残し、差分を取る)。</blockquote></details>
+<details><summary>4 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/github-repo-lens">github-repo-lens</a>(GitHub のリポジトリの事実を出典つきでコピーし、自分の公開リポジトリをルールと Actions の書き方で点検する Chrome 拡張(非公式))。</blockquote></details>
 <!-- AMIDA:END -->
 
 </details>
