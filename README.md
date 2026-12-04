@@ -84,7 +84,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 </details>
 
 <details>
-<summary><picture><img src="assets/arc-apps.svg" height="40" align="middle" alt="アプリ / APPS (12)"></picture></summary>
+<summary><picture><img src="assets/arc-apps.svg" height="40" align="middle" alt="アプリ / APPS (15)"></picture></summary>
 <br>
 
 | Repo | 内容 | Lang | Release |
@@ -95,11 +95,14 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 | [hush-switch](https://github.com/takosasi-dev/hush-switch) | 指定したアプリの音だけをボタン1つでミュート/解除する Windows 用ソフト (C# / WPF / Core Audio) | C# | v0.3.0 |
 | [kanade-daw](https://github.com/takosasi-dev/kanade-daw) | AI 音楽生成・自動採譜を核にした統合 DAW(C++20 / JUCE 8、ローカル完結) | C++ | v0.6.0 |
 | [koe-loom](https://github.com/takosasi-dev/koe-loom) | Discord などで使える Windows 11 向けボイスチェンジャー（DSP のみ、JUCE / C++）。プレリリース | C++ | v0.6.0 |
+| [mojifix](https://github.com/takosasi-dev/mojifix) | Repair Japanese mojibake (文字化け) strictly: 縺薙ｓ縺ｫ縺｡縺ｯ → こんにちは. Fixes garbled file names and ZIP member names. Never guesses lost bytes. Stdlib only. | Python | v0.1.0 |
 | [padsight](https://github.com/takosasi-dev/padsight) | ゲームパッドの入力(ボタン・スティック・入力の履歴)を、ゲームの上に重ねて表示する Windows の常駐アプリ | C# | - |
 | [port-patch](https://github.com/takosasi-dev/port-patch) | AlmaLinux 9 の更新と、待ち受けポート・firewalld の食い違いを 1 画面で見る TUI(開発中・実機未確認) | Python | - |
 | [procsight](https://github.com/takosasi-dev/procsight) | タスクマネージャーの代わりになる、日本語の Windows 11 用プロセス管理(Rust + egui)。プロセスには触らずに調べる | Rust | v0.4.0 |
 | [rigsight](https://github.com/takosasi-dev/rigsight) | Windows の PC の CPU・GPU・マザーボード・メモリ・ストレージの状態を、日本語の画面とグラフで見る常駐ソフト(センサーは読むだけ。ハードウェアには書き込まない) | C# | v0.4.0 |
+| [slice-sight](https://github.com/takosasi-dev/slice-sight) | Windows 11 のディスク管理: 容量分析・空き容量の推移・健康状態・掃除と、データが消えないパーティション操作(Rust + egui) | Rust | v0.1.0 |
 | [taskdeck](https://github.com/takosasi-dev/taskdeck) | Windows 常駐の Todo アプリ。どこからでも Ctrl+Shift+Space で1行入力 | C# | v0.1.1 |
+| [textkeep](https://github.com/takosasi-dev/textkeep) | Edit text files without changing their encoding, BOM, or line endings. CP932-aware, atomic, keeps Windows attributes/ACL/ADS. Stdlib only. | Python | v0.1.0 |
 | [wiresight](https://github.com/takosasi-dev/wiresight) | 通信しているプロセスと相手先を見るだけの Windows 用モニター(通信は止めない・変えない) | C# | v0.1.0 |
 
 </details>
@@ -239,7 +242,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 <picture><source media="(max-width: 600px)" srcset="assets/timetable-m.svg"><img src="assets/timetable.svg" width="100%" alt="時刻表: 過去 4 週間の公開コミットを、コミットした時刻で並べた駅の時刻表。行が「時」、数字が「分」。平日と土・休日の 2 列で、始発・終電・いちばん混む時間帯に印"></picture>
 <!-- The annual report is on show in December only. scripts/ext_annual.py fills this in. -->
 <!-- ANNUAL:START -->
-<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 3 日 現在)。新設した駅 83 駅、リリースを出した駅 63 駅、総運行本数 1,189 本、運行した日(336 日中) 81 日、最長の連続運行 24 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 9 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 34 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 173 本"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 4 日 現在)。新設した駅 86 駅、リリースを出した駅 66 駅、総運行本数 1,220 本、運行した日(338 日中) 83 日、最長の連続運行 26 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 9 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 34 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 204 本"></picture>
 <!-- ANNUAL:END -->
 
 </div>
@@ -433,7 +436,7 @@ LED の板を、列車の案内が一瞬で通過します。4 けたの列車�
 <img src="assets/fortune.svg" width="100%" alt="本日の運行占い。毎朝引き直します">
 
 <!-- FORTUNE:START -->
-本日のおすすめ: <a href="https://github.com/takosasi-dev/diag-sheet">diag-sheet</a>（診断ツールの結果 JSON を共通のシート形式に変換する）
+本日のおすすめ: <a href="https://github.com/takosasi-dev/wishcompare">wishcompare</a>（買うか迷っている商品を取り込み、価格を記録日つきで並べて比べる Chrome 拡張）
 <!-- FORTUNE:END -->
 
 </details>
@@ -493,9 +496,9 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 <img src="assets/subnet.svg" width="100%" alt="本日のサブネット問題">
 
 <!-- SUBNET:START -->
-<details><summary>10.163.220.0</summary><blockquote><b>不正解。</b>それは /24 のときの答えです。/27 はもっと細かく区切ります。</blockquote></details>
-<details><summary>10.163.220.65</summary><blockquote><b>不正解。</b>それは最初に使えるホストのアドレスです。ネットワークアドレスはその 1 つ前です。</blockquote></details>
-<details><summary>10.163.220.64</summary><blockquote><b>正解。</b>/27 は、最後の数字を 32 ずつに区切ります。81 は 64〜95 の区切りに入るので、ネットワークアドレスは 10.163.220.64、ブロードキャストアドレスは 10.163.220.95。アドレスは全部で 32 個、使えるホストはそこから 2 を引いて 30 台です。</blockquote></details>
+<details><summary>30 台</summary><blockquote><b>不正解。</b>それは /27 のときの答えです。</blockquote></details>
+<details><summary>15 台</summary><blockquote><b>不正解。</b>引くのは 2 つです(ネットワークアドレスとブロードキャストアドレス)。</blockquote></details>
+<details><summary>14 台</summary><blockquote><b>正解。</b>/28 は、最後の数字を 16 ずつに区切ります。153 は 144〜159 の区切りに入るので、ネットワークアドレスは 192.168.5.144、ブロードキャストアドレスは 192.168.5.159。アドレスは全部で 16 個、使えるホストはそこから 2 を引いて 14 台です。</blockquote></details>
 <!-- SUBNET:END -->
 
 </details>
@@ -511,10 +514,10 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 たどり終わったら、選んだのりばを押して答え合わせをどうぞ。
 
 <!-- AMIDA:START -->
-<details><summary>1 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/report-age">report-age</a>(調査ノートがいつ書かれたか、どれだけ古いか、調べ直しが要るかを表示する)。</blockquote></details>
-<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/timer-board">timer-board</a>(systemd タイマーの次回・前回・成否を一覧にする TUI/CLI(読むだけ))。</blockquote></details>
-<details><summary>3 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/diag-cron">diag-cron</a>(診断ツールを定期実行して結果を測定条件つきで残し、差分を取る)。</blockquote></details>
-<details><summary>4 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/github-repo-lens">github-repo-lens</a>(GitHub のリポジトリの事実を出典つきでコピーし、自分の公開リポジトリをルールと Actions の書き方で点検する Chrome 拡張(非公式))。</blockquote></details>
+<details><summary>1 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/wiresight">wiresight</a>(通信しているプロセスと相手先を見るだけの Windows 用モニター(通信は止めない・変えない))。</blockquote></details>
+<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/sourcestamp">sourcestamp</a>(今開いているページの出典を Markdown の1行でコピーする Chrome 拡張(通信なし))。</blockquote></details>
+<details><summary>3 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/deskkit">deskkit</a>(Windows 用 QOL ツールキット(ModeShift / DropSort / LayoutKeep / ClipShelf)を1つの常駐アプリに)。</blockquote></details>
+<details><summary>4 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/github-repo-lens">github-repo-lens</a>(GitHub のリポジトリの事実を出典つきでコピーし、自分の公開リポジトリをルールと Actions の書き方で点検する Chrome 拡張(非公式))。</blockquote></details>
 <!-- AMIDA:END -->
 
 </details>
