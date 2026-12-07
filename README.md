@@ -58,28 +58,37 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 <!-- ARCHIVE:START -->
 
 <details>
-<summary><picture><img src="assets/arc-games.svg" height="40" align="middle" alt="ゲーム / GAMES (17)"></picture></summary>
+<summary><picture><img src="assets/arc-games.svg" height="40" align="middle" alt="ゲーム / GAMES (26)"></picture></summary>
 <br>
 
 | Repo | 内容 | Lang | Release |
 |---|---|---|---|
+| [beat-brawl](https://github.com/takosasi-dev/beat-brawl) | 曲の拍に合わせて殴る横スクロールアクション(仮称・Phase 0、Godot + Blender) | GDScript | - |
 | [dash-cut](https://github.com/takosasi-dev/dash-cut) | 突進の線で、まとめて斬る。画面を払って突進し、線の上の敵をまとめて斬る、ブラウザで遊べる 60 秒のゲーム(Godot 4.7 / Web) | GDScript | - |
 | [delve-down](https://github.com/takosasi-dev/delve-down) | ターミナルで遊ぶ、文字で描くダンジョンのローグライク(Python 標準ライブラリだけ) | Python | v0.1.0 |
+| [giant-scale](https://github.com/takosasi-dev/giant-scale) | 動く巨大なボスの体をよじ登って弱点を突くアクション(仮称・Phase 0、Godot + Blender) | GDScript | - |
+| [gust-gobble](https://github.com/takosasi-dev/gust-gobble) | 竜巻になって物を巻き込み、大きく育つアクション(仮称・Phase 0、Godot + Blender) | GDScript | - |
 | [key-blink](https://github.com/takosasi-dev/key-blink) | 押したキーの場所へ、一瞬で跳ぶ。キーボードの 30 キーが自機の場所になる縦のシューティング、ブラウザで遊べるゲーム(Godot 4.7 / Web) | GDScript | - |
 | [key-flak](https://github.com/takosasi-dev/key-flak) | 押して、離した高さで落とす。中の段の 10 キーを発射台にしてミサイルから町を守る、ブラウザで遊べるゲーム(Godot 4.7 / Web) | GDScript | - |
 | [key-swat](https://github.com/takosasi-dev/key-swat) | 広がる前に、そのキーを押して潰す。画面のキーボードに湧く虫を手元のキーで潰す、ブラウザで遊べるゲーム(Godot 4.7 / Web) | GDScript | - |
 | [key-turf](https://github.com/takosasi-dev/key-turf) | 外に線を引いて戻ると、囲んだ所が自分の色になる。1 つのキーボードを 2 人で分ける(1 人なら CPU と)、ブラウザで遊べる陣取り(Godot 4.7 / Web) | GDScript | - |
+| [knock-chain](https://github.com/takosasi-dev/knock-chain) | 敵を殴って飛ばし、飛んだ敵で連鎖させる横視点アクション(仮称・Phase 0、Godot + Blender) | GDScript | - |
 | [luck-ladder](https://github.com/takosasi-dev/luck-ladder) | ブラウザで遊べるトランプのハイ&ロー(Godot 4.7.2 / Web) | GDScript | v0.8.0 |
 | [mel-gacha-mock](https://github.com/takosasi-dev/mel-gacha-mock) | メルガチャの「ガチャを引く」の動きだけを Godot で写したモック(ダミーのメール) | GDScript | - |
 | [packet-bouncer](https://github.com/takosasi-dev/packet-bouncer) | ブラウザで遊ぶパケット検問ゲーム(Godot 4.7・開発中) | GDScript | - |
 | [parry-duel](https://github.com/takosasi-dev/parry-duel) | 当たる瞬間に、弾く。敵の攻撃を弾いて反撃する、ブラウザで遊べる 1 対 1 のゲーム(Godot 4.7 / Web) | GDScript | v0.3.0 |
+| [parry-storm](https://github.com/takosasi-dev/parry-storm) | 飛んでくる弾を弾き返して進む横スクロールアクション(仮称・Phase 0、Godot + Blender) | GDScript | - |
+| [pit-plunge](https://github.com/takosasi-dev/pit-plunge) | 縦穴を落ちながら敵を踏んでつなぐアクション(仮称・Phase 0、Godot + Blender) | GDScript | - |
 | [rail-rampage](https://github.com/takosasi-dev/rail-rampage) | トロッコ問題を題材にした横スクロールの1ボタン破壊ゲーム（Godot 4） | GDScript | v0.2.0 |
 | [reply-riff](https://github.com/takosasi-dev/reply-riff) | 1 小節を聞いて、A S D F J K L ; の 8 キーで弾き返す。合うと伴奏が育つ、ブラウザで遊べる耳コピのゲーム(Godot 4.7 / Web) | GDScript | - |
 | [root-call](https://github.com/takosasi-dev/root-call) | 夜間当番になって、端末にコマンドを打って夜の障害を原因から直す、ブラウザで遊べるゲーム(Godot 4.7 / Web) | GDScript | - |
+| [rubble-route](https://github.com/takosasi-dev/rubble-route) | 地形を叩いて壊し、崩して道を作る横スクロール(仮称・Phase 0、Godot + Blender) | GDScript | - |
 | [shapez-quad-forge](https://github.com/takosasi-dev/shapez-quad-forge) | shapez.io の目標シェイプから建物数最小の構築手順を逆算するツール (QuadForge) | Python | v0.2.0 |
 | [sling-arc](https://github.com/takosasi-dev/sling-arc) | 惑星の重力で軌道を曲げてゴールに入れる、ブラウザで遊ぶ 2D ゲーム(Godot 4.7) | GDScript | v0.1.1 |
 | [steer-row](https://github.com/takosasi-dev/steer-row) | 押すキーで切る角度を選ぶ。中の段の 10 キーをハンドルの目盛りにして前の自分の幽霊と競う、ブラウザで遊べるレースゲーム(Godot 4.7 / Web) | GDScript | - |
 | [tako-tower](https://github.com/takosasi-dev/tako-tower) | タップした壁に、張り付いて登る。タコが腕を伸ばして塔を登る、ブラウザで遊べるタイムアタック(Godot 4.7 / Web) | GDScript | - |
+| [tether-blade](https://github.com/takosasi-dev/tether-blade) | ワイヤーで振り子のように飛び、すれ違いざまに斬る横スクロール(仮称・Phase 0、Godot + Blender) | GDScript | - |
+| [trick-trail](https://github.com/takosasi-dev/trick-trail) | スケボーで押して跳んで技をつなぐ横スクロール(仮称・Phase 0、Godot + Blender) | GDScript | - |
 
 </details>
 
@@ -100,7 +109,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 | [port-patch](https://github.com/takosasi-dev/port-patch) | AlmaLinux 9 の更新と、待ち受けポート・firewalld の食い違いを 1 画面で見る TUI(開発中・実機未確認) | Python | - |
 | [procsight](https://github.com/takosasi-dev/procsight) | タスクマネージャーの代わりになる、日本語の Windows 11 用プロセス管理(Rust + egui)。プロセスには触らずに調べる | Rust | v0.4.0 |
 | [rigsight](https://github.com/takosasi-dev/rigsight) | Windows の PC の CPU・GPU・マザーボード・メモリ・ストレージの状態を、日本語の画面とグラフで見る常駐ソフト(センサーは読むだけ。ハードウェアには書き込まない) | C# | v0.4.0 |
-| [slice-sight](https://github.com/takosasi-dev/slice-sight) | Windows 11 のディスク管理: 容量分析・空き容量の推移・健康状態・掃除と、データが消えないパーティション操作(Rust + egui) | Rust | v0.1.0 |
+| [slice-sight](https://github.com/takosasi-dev/slice-sight) | Windows 11 のディスク管理: 容量分析・空き容量の推移・健康状態・掃除と、データが消えないパーティション操作(Rust + egui) | Rust | v0.2.0 |
 | [taskdeck](https://github.com/takosasi-dev/taskdeck) | Windows 常駐の Todo アプリ。どこからでも Ctrl+Shift+Space で1行入力 | C# | v0.1.1 |
 | [textkeep](https://github.com/takosasi-dev/textkeep) | Edit text files without changing their encoding, BOM, or line endings. CP932-aware, atomic, keeps Windows attributes/ACL/ADS. Stdlib only. | Python | v0.1.0 |
 | [wiresight](https://github.com/takosasi-dev/wiresight) | 通信しているプロセスと相手先を見るだけの Windows 用モニター(通信は止めない・変えない) | C# | v0.1.0 |
@@ -242,7 +251,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 <picture><source media="(max-width: 600px)" srcset="assets/timetable-m.svg"><img src="assets/timetable.svg" width="100%" alt="時刻表: 過去 4 週間の公開コミットを、コミットした時刻で並べた駅の時刻表。行が「時」、数字が「分」。平日と土・休日の 2 列で、始発・終電・いちばん混む時間帯に印"></picture>
 <!-- The annual report is on show in December only. scripts/ext_annual.py fills this in. -->
 <!-- ANNUAL:START -->
-<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 4 日 現在)。新設した駅 86 駅、リリースを出した駅 66 駅、総運行本数 1,220 本、運行した日(338 日中) 83 日、最長の連続運行 26 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 9 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 34 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 204 本"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 7 日 現在)。新設した駅 95 駅、リリースを出した駅 66 駅、総運行本数 1,262 本、運行した日(341 日中) 83 日、最長の連続運行 28 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 8 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 28 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 253 本"></picture>
 <!-- ANNUAL:END -->
 
 </div>
@@ -436,7 +445,7 @@ LED の板を、列車の案内が一瞬で通過します。4 けたの列車�
 <img src="assets/fortune.svg" width="100%" alt="本日の運行占い。毎朝引き直します">
 
 <!-- FORTUNE:START -->
-本日のおすすめ: <a href="https://github.com/takosasi-dev/wishcompare">wishcompare</a>（買うか迷っている商品を取り込み、価格を記録日つきで並べて比べる Chrome 拡張）
+本日のおすすめ: <a href="https://github.com/takosasi-dev/taskdeck">taskdeck</a>（Windows 常駐の Todo アプリ。どこからでも Ctrl+Shift+Space で1行入力）
 <!-- FORTUNE:END -->
 
 </details>
@@ -496,9 +505,9 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 <img src="assets/subnet.svg" width="100%" alt="本日のサブネット問題">
 
 <!-- SUBNET:START -->
-<details><summary>30 台</summary><blockquote><b>不正解。</b>それは /27 のときの答えです。</blockquote></details>
-<details><summary>15 台</summary><blockquote><b>不正解。</b>引くのは 2 つです(ネットワークアドレスとブロードキャストアドレス)。</blockquote></details>
-<details><summary>14 台</summary><blockquote><b>正解。</b>/28 は、最後の数字を 16 ずつに区切ります。153 は 144〜159 の区切りに入るので、ネットワークアドレスは 192.168.5.144、ブロードキャストアドレスは 192.168.5.159。アドレスは全部で 16 個、使えるホストはそこから 2 を引いて 14 台です。</blockquote></details>
+<details><summary>172.24.130.160</summary><blockquote><b>正解。</b>/28 は、最後の数字を 16 ずつに区切ります。174 は 160〜175 の区切りに入るので、ネットワークアドレスは 172.24.130.160、ブロードキャストアドレスは 172.24.130.175。アドレスは全部で 16 個、使えるホストはそこから 2 を引いて 14 台です。</blockquote></details>
+<details><summary>172.24.130.161</summary><blockquote><b>不正解。</b>それは最初に使えるホストのアドレスです。ネットワークアドレスはその 1 つ前です。</blockquote></details>
+<details><summary>172.24.130.0</summary><blockquote><b>不正解。</b>それは /24 のときの答えです。/28 はもっと細かく区切ります。</blockquote></details>
 <!-- SUBNET:END -->
 
 </details>
@@ -514,10 +523,10 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 たどり終わったら、選んだのりばを押して答え合わせをどうぞ。
 
 <!-- AMIDA:START -->
-<details><summary>1 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/wiresight">wiresight</a>(通信しているプロセスと相手先を見るだけの Windows 用モニター(通信は止めない・変えない))。</blockquote></details>
-<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/sourcestamp">sourcestamp</a>(今開いているページの出典を Markdown の1行でコピーする Chrome 拡張(通信なし))。</blockquote></details>
-<details><summary>3 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/deskkit">deskkit</a>(Windows 用 QOL ツールキット(ModeShift / DropSort / LayoutKeep / ClipShelf)を1つの常駐アプリに)。</blockquote></details>
-<details><summary>4 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/github-repo-lens">github-repo-lens</a>(GitHub のリポジトリの事実を出典つきでコピーし、自分の公開リポジトリをルールと Actions の書き方で点検する Chrome 拡張(非公式))。</blockquote></details>
+<details><summary>1 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/spec-lint">spec-lint</a>(開いている仕様ノートを、ルールノートの決まりと照らして点検する)。</blockquote></details>
+<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/wishcompare">wishcompare</a>(買うか迷っている商品を取り込み、価格を記録日つきで並べて比べる Chrome 拡張)。</blockquote></details>
+<details><summary>3 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/minecraft-build-helper">minecraft-build-helper</a>(Minecraft統合版の協力建築支援。設計図・ゴースト表示・ミラー設置・集合TP)。</blockquote></details>
+<details><summary>4 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/research-tabs">research-tabs</a>(調べ物で開いたタブを出典の一覧(Markdown)にまとめ、コピーや Obsidian のノートにする Chrome 拡張)。</blockquote></details>
 <!-- AMIDA:END -->
 
 </details>
