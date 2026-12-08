@@ -251,7 +251,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 <picture><source media="(max-width: 600px)" srcset="assets/timetable-m.svg"><img src="assets/timetable.svg" width="100%" alt="時刻表: 過去 4 週間の公開コミットを、コミットした時刻で並べた駅の時刻表。行が「時」、数字が「分」。平日と土・休日の 2 列で、始発・終電・いちばん混む時間帯に印"></picture>
 <!-- The annual report is on show in December only. scripts/ext_annual.py fills this in. -->
 <!-- ANNUAL:START -->
-<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 7 日 現在)。新設した駅 95 駅、リリースを出した駅 66 駅、総運行本数 1,262 本、運行した日(341 日中) 83 日、最長の連続運行 28 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 8 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 28 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 253 本"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 8 日 現在)。新設した駅 95 駅、リリースを出した駅 66 駅、総運行本数 1,263 本、運行した日(342 日中) 84 日、最長の連続運行 28 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 8 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 28 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 254 本"></picture>
 <!-- ANNUAL:END -->
 
 </div>
@@ -445,7 +445,7 @@ LED の板を、列車の案内が一瞬で通過します。4 けたの列車�
 <img src="assets/fortune.svg" width="100%" alt="本日の運行占い。毎朝引き直します">
 
 <!-- FORTUNE:START -->
-本日のおすすめ: <a href="https://github.com/takosasi-dev/taskdeck">taskdeck</a>（Windows 常駐の Todo アプリ。どこからでも Ctrl+Shift+Space で1行入力）
+本日のおすすめ: <a href="https://github.com/takosasi-dev/sourcestamp">sourcestamp</a>（今開いているページの出典を Markdown の1行でコピーする Chrome 拡張(通信なし)）
 <!-- FORTUNE:END -->
 
 </details>
@@ -505,9 +505,9 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 <img src="assets/subnet.svg" width="100%" alt="本日のサブネット問題">
 
 <!-- SUBNET:START -->
-<details><summary>172.24.130.160</summary><blockquote><b>正解。</b>/28 は、最後の数字を 16 ずつに区切ります。174 は 160〜175 の区切りに入るので、ネットワークアドレスは 172.24.130.160、ブロードキャストアドレスは 172.24.130.175。アドレスは全部で 16 個、使えるホストはそこから 2 を引いて 14 台です。</blockquote></details>
-<details><summary>172.24.130.161</summary><blockquote><b>不正解。</b>それは最初に使えるホストのアドレスです。ネットワークアドレスはその 1 つ前です。</blockquote></details>
-<details><summary>172.24.130.0</summary><blockquote><b>不正解。</b>それは /24 のときの答えです。/28 はもっと細かく区切ります。</blockquote></details>
+<details><summary>16 台</summary><blockquote><b>不正解。</b>それはアドレスの総数です。ネットワークアドレスとブロードキャストアドレスの 2 つは使えません。</blockquote></details>
+<details><summary>30 台</summary><blockquote><b>不正解。</b>それは /27 のときの答えです。</blockquote></details>
+<details><summary>14 台</summary><blockquote><b>正解。</b>/28 は、最後の数字を 16 ずつに区切ります。93 は 80〜95 の区切りに入るので、ネットワークアドレスは 172.20.1.80、ブロードキャストアドレスは 172.20.1.95。アドレスは全部で 16 個、使えるホストはそこから 2 を引いて 14 台です。</blockquote></details>
 <!-- SUBNET:END -->
 
 </details>
@@ -523,10 +523,10 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 たどり終わったら、選んだのりばを押して答え合わせをどうぞ。
 
 <!-- AMIDA:START -->
-<details><summary>1 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/spec-lint">spec-lint</a>(開いている仕様ノートを、ルールノートの決まりと照らして点検する)。</blockquote></details>
-<details><summary>2 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/wishcompare">wishcompare</a>(買うか迷っている商品を取り込み、価格を記録日つきで並べて比べる Chrome 拡張)。</blockquote></details>
-<details><summary>3 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/minecraft-build-helper">minecraft-build-helper</a>(Minecraft統合版の協力建築支援。設計図・ゴースト表示・ミラー設置・集合TP)。</blockquote></details>
-<details><summary>4 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/research-tabs">research-tabs</a>(調べ物で開いたタブを出典の一覧(Markdown)にまとめ、コピーや Obsidian のノートにする Chrome 拡張)。</blockquote></details>
+<details><summary>1 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/blocker-board">blocker-board</a>(仕様ノートの未記入プレースホルダと、止めているフェーズを一覧にする)。</blockquote></details>
+<details><summary>2 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/research-tabs">research-tabs</a>(調べ物で開いたタブを出典の一覧(Markdown)にまとめ、コピーや Obsidian のノートにする Chrome 拡張)。</blockquote></details>
+<details><summary>3 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/koe-loom">koe-loom</a>(Discord などで使える Windows 11 向けボイスチェンジャー（DSP のみ、JUCE / C++）。プレリリース)。</blockquote></details>
+<details><summary>4 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/tab-span">tab-span</a>(Android タブレットを、Windows PC の拡張モニターにする(開発中。PC 側の試作だけ))。</blockquote></details>
 <!-- AMIDA:END -->
 
 </details>
