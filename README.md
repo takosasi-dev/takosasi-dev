@@ -251,7 +251,7 @@ The whole page in English: <a href="README.en.md">README.en.md</a>
 <picture><source media="(max-width: 600px)" srcset="assets/timetable-m.svg"><img src="assets/timetable.svg" width="100%" alt="時刻表: 過去 4 週間の公開コミットを、コミットした時刻で並べた駅の時刻表。行が「時」、数字が「分」。平日と土・休日の 2 列で、始発・終電・いちばん混む時間帯に印"></picture>
 <!-- The annual report is on show in December only. scripts/ext_annual.py fills this in. -->
 <!-- ANNUAL:START -->
-<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 8 日 現在)。新設した駅 95 駅、リリースを出した駅 66 駅、総運行本数 1,263 本、運行した日(342 日中) 84 日、最長の連続運行 28 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 8 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 28 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 254 本"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/annual-m.svg"><img src="assets/annual.svg" width="100%" alt="2026 年 年間運行報告(12 月 12 日 現在)。新設した駅 95 駅、リリースを出した駅 66 駅、総運行本数 1,323 本、運行した日(346 日中) 87 日、最長の連続運行 28 日、最多運行日(111 本) 12/2。月ごとの運行本数: 1 月 0 本、2 月 0 本、3 月 0 本、4 月 8 本、5 月 33 本、6 月 1 本、7 月 6 本、8 月 28 本、9 月 31 本、10 月 444 本、11 月 458 本、12 月 314 本"></picture>
 <!-- ANNUAL:END -->
 
 </div>
@@ -445,7 +445,7 @@ LED の板を、列車の案内が一瞬で通過します。4 けたの列車�
 <img src="assets/fortune.svg" width="100%" alt="本日の運行占い。毎朝引き直します">
 
 <!-- FORTUNE:START -->
-本日のおすすめ: <a href="https://github.com/takosasi-dev/sourcestamp">sourcestamp</a>（今開いているページの出典を Markdown の1行でコピーする Chrome 拡張(通信なし)）
+本日のおすすめ: <a href="https://github.com/takosasi-dev/dbc-gui">dbc-gui</a>（DBC の PC 側。SSH トンネル越しに Linux サーバの systemd unit 単位の負荷を見る）
 <!-- FORTUNE:END -->
 
 </details>
@@ -505,9 +505,9 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 <img src="assets/subnet.svg" width="100%" alt="本日のサブネット問題">
 
 <!-- SUBNET:START -->
-<details><summary>16 台</summary><blockquote><b>不正解。</b>それはアドレスの総数です。ネットワークアドレスとブロードキャストアドレスの 2 つは使えません。</blockquote></details>
-<details><summary>30 台</summary><blockquote><b>不正解。</b>それは /27 のときの答えです。</blockquote></details>
-<details><summary>14 台</summary><blockquote><b>正解。</b>/28 は、最後の数字を 16 ずつに区切ります。93 は 80〜95 の区切りに入るので、ネットワークアドレスは 172.20.1.80、ブロードキャストアドレスは 172.20.1.95。アドレスは全部で 16 個、使えるホストはそこから 2 を引いて 14 台です。</blockquote></details>
+<details><summary>172.23.255.255</summary><blockquote><b>不正解。</b>それは /16 のときの答えです。/21 はもっと細かく区切ります。</blockquote></details>
+<details><summary>172.23.199.254</summary><blockquote><b>不正解。</b>それは最後に使えるホストのアドレスです。ブロードキャストアドレスはその 1 つ後ろです。</blockquote></details>
+<details><summary>172.23.199.255</summary><blockquote><b>正解。</b>/21 は、3 番目の数字を 8 ずつに区切ります。195 は 192〜199 の区切りに入るので、ネットワークアドレスは 172.23.192.0、ブロードキャストアドレスは 172.23.199.255。アドレスは全部で 2,048 個、使えるホストはそこから 2 を引いて 2,046 台です。</blockquote></details>
 <!-- SUBNET:END -->
 
 </details>
@@ -523,10 +523,10 @@ Web サーバのアクセスログです。6 行のうち、攻撃の行を当�
 たどり終わったら、選んだのりばを押して答え合わせをどうぞ。
 
 <!-- AMIDA:START -->
-<details><summary>1 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/blocker-board">blocker-board</a>(仕様ノートの未記入プレースホルダと、止めているフェーズを一覧にする)。</blockquote></details>
-<details><summary>2 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/research-tabs">research-tabs</a>(調べ物で開いたタブを出典の一覧(Markdown)にまとめ、コピーや Obsidian のノートにする Chrome 拡張)。</blockquote></details>
-<details><summary>3 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/koe-loom">koe-loom</a>(Discord などで使える Windows 11 向けボイスチェンジャー（DSP のみ、JUCE / C++）。プレリリース)。</blockquote></details>
-<details><summary>4 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/tab-span">tab-span</a>(Android タブレットを、Windows PC の拡張モニターにする(開発中。PC 側の試作だけ))。</blockquote></details>
+<details><summary>1 番のりば</summary><blockquote><b>B</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/hush-switch">hush-switch</a>(指定したアプリの音だけをボタン1つでミュート/解除する Windows 用ソフト (C# / WPF / Core Audio))。</blockquote></details>
+<details><summary>2 番のりば</summary><blockquote><b>C</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/kanade-daw">kanade-daw</a>(AI 音楽生成・自動採譜を核にした統合 DAW(C++20 / JUCE 8、ローカル完結))。</blockquote></details>
+<details><summary>3 番のりば</summary><blockquote><b>D</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/glintloop">glintloop</a>(画像にエフェクトを重ねて短いループ アニメーション(GIF・APNG・WebP)を作る Windows アプリ)。</blockquote></details>
+<details><summary>4 番のりば</summary><blockquote><b>A</b> に着きます。本日のおすすめは <a href="https://github.com/takosasi-dev/parry-storm">parry-storm</a>(飛んでくる弾を弾き返して進む横スクロールアクション(仮称・Phase 0、Godot + Blender))。</blockquote></details>
 <!-- AMIDA:END -->
 
 </details>
